@@ -1,0 +1,217 @@
+Transaction_ID,Date,Month,Department,Category,Budget_Amount,Actual_Amount,Currency,Approved_By,Notes
+TXN-1000,2024-01-22,January,Marketing,Marketing Ads,3750,4085.28,USD,Alice Johnson,Recurring
+TXN-1001,2024-01-07,January,Marketing,Travel,666.67,650.08,USD,David Lee,Approved
+TXN-1002,2024-01-14,January,Marketing,Salaries,10000,11165.84,USD,Carol White,
+TXN-1003,2024-01-28,January,Engineering,Software,2916.67,3716.26,USD,Carol White,Recurring
+TXN-1004,2024-01-03,January,Engineering,Salaries,16666.67,15964.21,USD,Carol White,
+TXN-1005,2024-01-08,January,Engineering,Training,1250,1197.32,USD,Carol White,Q1 expenses
+TXN-1006,2024-01-06,January,Hr,Salaries,7500,9631.94,USD,Carol White,
+TXN-1007,2024-01-06,January,Hr,Training,1000,1138.14,USD,Bob Smith,Approved
+TXN-1008,2024-01-11,January,Hr,Office Supplies,416.67,381.46,USD,Alice Johnson,Approved
+TXN-1009,2024-01-19,January,Finance,Salaries,7916.67,8689.82,USD,Carol White,Approved
+TXN-1010,2024-01-08,January,Finance,Consulting,1666.67,1527.64,USD,Carol White,
+TXN-1011,2024-01-17,January,Finance,Software,833.33,763.47,USD,David Lee,Q1 expenses
+TXN-1012,2024-01-20,January,Operations,Utilities,1500,1565.33,USD,Alice Johnson,Pending review
+TXN-1013,2024-01-01,January,Operations,Salaries,9166.67,6009.76,USD,Alice Johnson,
+TXN-1014,2024-01-06,January,Operations,Office Supplies,666.67,459.68,USD,David Lee,Q1 expenses
+TXN-1015,2024-01-04,January,Sales,Travel,2083.33,1872.47,USD,Carol White,
+TXN-1016,2024-01-17,January,Sales,Salaries,12500,10221.13,USD,Alice Johnson,Recurring
+TXN-1017,2024-01-10,January,Sales,Marketing Ads,2500,2641.41,USD,Bob Smith,Q1 expenses
+TXN-1018,2024-02-25,February,Marketing,Marketing Ads,3750,3137.08,USD,Bob Smith,Approved
+TXN-1019,2024-02-07,February,Marketing,Travel,666.67,497.19,USD,Bob Smith,
+TXN-1020,2024-02-04,February,Marketing,Salaries,10000,12638.17,USD,Bob Smith,Approved
+TXN-1021,2024-02-23,February,Engineering,Software,2916.67,2798.14,USD,Alice Johnson,Approved
+TXN-1022,2024-02-16,February,Engineering,Salaries,16666.67,16869.25,USD,Bob Smith,Recurring
+TXN-1023,2024-02-26,February,Engineering,Training,1250,929.43,USD,David Lee,Approved
+TXN-1024,2024-02-02,February,Hr,Salaries,7500,6765.08,USD,Alice Johnson,Q1 expenses
+TXN-1025,2024-02-15,February,Hr,Training,1000,1019.97,USD,Bob Smith,Pending review
+TXN-1026,2024-02-28,February,Hr,Office Supplies,416.67,330.34,USD,Alice Johnson,Q1 expenses
+TXN-1027,2024-02-08,February,Finance,Salaries,7916.67,8452.04,USD,Bob Smith,Pending review
+TXN-1028,2024-02-13,February,Finance,Consulting,1666.67,1486.48,USD,Carol White,Pending review
+TXN-1029,2024-02-16,February,Finance,Software,833.33,789.58,USD,Bob Smith,Approved
+TXN-1030,2024-02-02,February,Operations,Utilities,1500,1337.54,USD,Alice Johnson,Recurring
+TXN-1031,2024-02-28,February,Operations,Salaries,9166.67,12222.93,USD,Bob Smith,Q1 expenses
+TXN-1032,2024-02-08,February,Operations,Office Supplies,666.67,665.05,USD,Alice Johnson,Recurring
+TXN-1033,2024-02-22,February,Sales,Travel,2083.33,1686.69,USD,Carol White,Approved
+TXN-1034,2024-02-03,February,Sales,Salaries,12500,14350.73,USD,Alice Johnson,Pending review
+TXN-1035,2024-02-05,February,Sales,Marketing Ads,2500,1950.62,USD,Carol White,Q1 expenses
+TXN-1036,2024-03-20,March,Marketing,Marketing Ads,3750,3890.98,USD,Alice Johnson,
+TXN-1037,2024-03-04,March,Marketing,Travel,666.67,431.51,USD,Alice Johnson,
+TXN-1038,2024-03-21,March,Marketing,Salaries,10000,7609.27,USD,Carol White,Recurring
+TXN-1039,2024-03-09,March,Engineering,Software,2916.67,3020.02,USD,Alice Johnson,Q1 expenses
+TXN-1040,2024-03-23,March,Engineering,Salaries,16666.67,18882.07,USD,David Lee,Recurring
+TXN-1041,2024-03-27,March,Engineering,Training,1250,1288.56,USD,Carol White,Recurring
+TXN-1042,2024-03-28,March,Hr,Salaries,7500,7343.87,USD,Alice Johnson,
+TXN-1043,2024-03-14,March,Hr,Training,1000,945.8,USD,Bob Smith,Approved
+TXN-1044,2024-03-24,March,Hr,Office Supplies,416.67,305.78,USD,Carol White,Pending review
+TXN-1045,2024-03-04,March,Finance,Salaries,7916.67,6890.89,USD,David Lee,Q1 expenses
+TXN-1046,2024-03-26,March,Finance,Consulting,1666.67,1528.48,USD,Bob Smith,Approved
+TXN-1047,2024-03-09,March,Finance,Software,833.33,991.9,USD,Carol White,
+TXN-1048,2024-03-09,March,Operations,Utilities,1500,1592.78,USD,Bob Smith,Recurring
+TXN-1049,2024-03-11,March,Operations,Salaries,9166.67,6257.65,USD,David Lee,Recurring
+TXN-1050,2024-03-14,March,Operations,Office Supplies,666.67,705.56,USD,Alice Johnson,Recurring
+TXN-1051,2024-03-12,March,Sales,Travel,2083.33,1938.92,USD,David Lee,Q1 expenses
+TXN-1052,2024-03-10,March,Sales,Salaries,12500,10976.93,USD,Carol White,
+TXN-1053,2024-03-13,March,Sales,Marketing Ads,2500,2775.25,USD,Bob Smith,Recurring
+TXN-1054,2024-04-26,April,Marketing,Marketing Ads,3750,4445.92,USD,Carol White,Pending review
+TXN-1055,2024-04-24,April,Marketing,Travel,666.67,778.42,USD,Bob Smith,
+TXN-1056,2024-04-25,April,Marketing,Salaries,10000,8489.41,USD,Bob Smith,
+TXN-1057,2024-04-20,April,Engineering,Software,2916.67,2754.33,USD,Alice Johnson,Pending review
+TXN-1058,2024-04-08,April,Engineering,Salaries,16666.67,17660.46,USD,Bob Smith,
+TXN-1059,2024-04-08,April,Engineering,Training,1250,1469.5,USD,Bob Smith,
+TXN-1060,2024-04-26,April,Hr,Salaries,7500,6853.11,USD,David Lee,
+TXN-1061,2024-04-27,April,Hr,Training,1000,966.58,USD,David Lee,Recurring
+TXN-1062,2024-04-27,April,Hr,Office Supplies,416.67,333.69,USD,Carol White,Recurring
+TXN-1063,2024-04-11,April,Finance,Salaries,7916.67,6212.07,USD,Carol White,Recurring
+TXN-1064,2024-04-14,April,Finance,Consulting,1666.67,1910.43,USD,David Lee,
+TXN-1065,2024-04-19,April,Finance,Software,833.33,1036.77,USD,Alice Johnson,Recurring
+TXN-1066,2024-04-27,April,Operations,Utilities,1500,1480.56,USD,David Lee,Recurring
+TXN-1067,2024-04-14,April,Operations,Salaries,9166.67,10822.5,USD,David Lee,Q1 expenses
+TXN-1068,2024-04-05,April,Operations,Office Supplies,666.67,710.07,USD,Alice Johnson,Pending review
+TXN-1069,2024-04-06,April,Sales,Travel,2083.33,1841.41,USD,Alice Johnson,
+TXN-1070,2024-04-25,April,Sales,Salaries,12500,13313.14,USD,David Lee,
+TXN-1071,2024-04-08,April,Sales,Marketing Ads,2500,3192.12,USD,Alice Johnson,
+TXN-1072,2024-05-08,May,Marketing,Marketing Ads,3750,3725.82,USD,Bob Smith,Pending review
+TXN-1073,2024-05-06,May,Marketing,Travel,666.67,854.43,USD,Alice Johnson,Approved
+TXN-1074,2024-05-13,May,Marketing,Salaries,10000,5284.46,USD,David Lee,
+TXN-1075,2024-05-10,May,Engineering,Software,2916.67,3348.17,USD,Alice Johnson,Recurring
+TXN-1076,2024-05-11,May,Engineering,Salaries,16666.67,16927.81,USD,Alice Johnson,Pending review
+TXN-1077,2024-05-23,May,Engineering,Training,1250,1182.72,USD,Bob Smith,Pending review
+TXN-1078,2024-05-25,May,Hr,Salaries,7500,7623.88,USD,David Lee,Pending review
+TXN-1079,2024-05-03,May,Hr,Training,1000,642.24,USD,Carol White,Pending review
+TXN-1080,2024-05-28,May,Hr,Office Supplies,416.67,400.19,USD,Carol White,Approved
+TXN-1081,2024-05-09,May,Finance,Salaries,7916.67,8425.56,USD,Alice Johnson,Recurring
+TXN-1082,2024-05-23,May,Finance,Consulting,1666.67,2110.04,USD,David Lee,
+TXN-1083,2024-05-08,May,Finance,Software,833.33,755.59,USD,Carol White,
+TXN-1084,2024-05-11,May,Operations,Utilities,1500,1281.71,USD,Carol White,
+TXN-1085,2024-05-24,May,Operations,Salaries,9166.67,8338.77,USD,Bob Smith,Approved
+TXN-1086,2024-05-10,May,Operations,Office Supplies,666.67,776.52,USD,Alice Johnson,Approved
+TXN-1087,2024-05-02,May,Sales,Travel,2083.33,2206.61,USD,Alice Johnson,Recurring
+TXN-1088,2024-05-01,May,Sales,Salaries,12500,11308.04,USD,Carol White,Pending review
+TXN-1089,2024-05-04,May,Sales,Marketing Ads,2500,2730.97,USD,Alice Johnson,Pending review
+TXN-1090,2024-06-10,June,Marketing,Marketing Ads,3750,3815.53,USD,Alice Johnson,Approved
+TXN-1091,2024-06-17,June,Marketing,Travel,666.67,782.91,USD,David Lee,Pending review
+TXN-1092,2024-06-02,June,Marketing,Salaries,10000,8736.3,USD,Alice Johnson,Approved
+TXN-1093,2024-06-06,June,Engineering,Software,2916.67,2744.65,USD,Alice Johnson,Pending review
+TXN-1094,2024-06-23,June,Engineering,Salaries,16666.67,15490.35,USD,David Lee,Q1 expenses
+TXN-1095,2024-06-07,June,Engineering,Training,1250,920.71,USD,David Lee,Q1 expenses
+TXN-1096,2024-06-06,June,Hr,Salaries,7500,7899.76,USD,Carol White,Recurring
+TXN-1097,2024-06-23,June,Hr,Training,1000,1046.99,USD,David Lee,
+TXN-1098,2024-06-11,June,Hr,Office Supplies,416.67,1046.99,USD,Carol White,Q1 expenses
+TXN-1099,2024-06-25,June,Finance,Salaries,7916.67,7582.38,USD,Carol White,Recurring
+TXN-1100,2024-06-06,June,Finance,Consulting,1666.67,1242.06,USD,David Lee,
+TXN-1101,2024-06-04,June,Finance,Software,833.33,770.23,USD,Bob Smith,
+TXN-1102,2024-06-02,June,Operations,Utilities,1500,1407.47,USD,David Lee,Q1 expenses
+TXN-1103,2024-06-01,June,Operations,Salaries,9166.67,7842.91,USD,David Lee,Pending review
+TXN-1104,2024-06-02,June,Operations,Office Supplies,666.67,647.32,USD,Bob Smith,
+TXN-1105,2024-06-21,June,Sales,Travel,2083.33,2234.85,USD,Bob Smith,
+TXN-1106,2024-06-04,June,Sales,Salaries,12500,16743.92,USD,David Lee,Q1 expenses
+TXN-1107,2024-06-14,June,Sales,Marketing Ads,2500,2578.56,USD,David Lee,Pending review
+TXN-1108,2024-07-05,July,Marketing,Marketing Ads,3750,3923.85,USD,Alice Johnson,
+TXN-1109,2024-07-01,July,Marketing,Travel,666.67,657.74,USD,Carol White,
+TXN-1110,2024-07-18,July,Marketing,Salaries,10000,6546.21,USD,David Lee,
+TXN-1111,2024-07-23,July,Engineering,Software,2916.67,2902.75,USD,Bob Smith,Recurring
+TXN-1112,2024-07-26,July,Engineering,Salaries,16666.67,16847.36,USD,David Lee,Pending review
+TXN-1113,2024-07-05,July,Engineering,Training,1250,1804.23,USD,Carol White,Q1 expenses
+TXN-1114,2024-07-14,July,Hr,Salaries,7500,7240.31,USD,Bob Smith,Q1 expenses
+TXN-1115,2024-07-28,July,Hr,Training,1000,1054.28,USD,Carol White,
+TXN-1116,2024-07-28,July,Hr,Office Supplies,416.67,414.07,USD,Alice Johnson,Recurring
+TXN-1117,2024-07-14,July,Finance,Salaries,7916.67,6251.3,USD,Alice Johnson,
+TXN-1118,2024-07-11,July,Finance,Consulting,1666.67,2009.52,USD,Alice Johnson,
+TXN-1119,2024-07-06,July,Finance,Software,833.33,946.12,USD,Bob Smith,Approved
+TXN-1120,2024-07-05,July,Operations,Utilities,1500,1713.58,USD,Bob Smith,Pending review
+TXN-1121,2024-07-10,July,Operations,Salaries,9166.67,7666.18,USD,Bob Smith,Q1 expenses
+TXN-1122,2024-07-09,July,Operations,Office Supplies,666.67,835.01,USD,David Lee,
+TXN-1123,2024-07-19,July,Sales,Travel,2083.33,1557.64,USD,Carol White,
+TXN-1124,2024-07-22,July,Sales,Salaries,12500,13820.43,USD,Alice Johnson,Recurring
+TXN-1125,2024-07-26,July,Sales,Marketing Ads,2500,3485.71,USD,Carol White,Approved
+TXN-1126,2024-08-27,August,Marketing,Marketing Ads,3750,3081.39,USD,Bob Smith,
+TXN-1127,2024-08-12,August,Marketing,Travel,666.67,598.71,USD,Bob Smith,Q1 expenses
+TXN-1128,2024-08-12,August,Marketing,Salaries,10000,10179.37,USD,Carol White,Approved
+TXN-1129,2024-08-11,August,Engineering,Software,2916.67,2652.34,USD,Alice Johnson,Pending review
+TXN-1130,2024-08-13,August,Engineering,Salaries,16666.67,12014.68,USD,Carol White,Q1 expenses
+TXN-1131,2024-08-22,August,Engineering,Training,1250,1265.43,USD,Carol White,Recurring
+TXN-1132,2024-08-20,August,Hr,Salaries,7500,6065.89,USD,Carol White,Recurring
+TXN-1133,2024-08-14,August,Hr,Training,1000,1085.25,USD,Alice Johnson,Approved
+TXN-1134,2024-08-18,August,Hr,Office Supplies,416.67,347.71,USD,Bob Smith,Pending review
+TXN-1135,2024-08-24,August,Finance,Salaries,7916.67,10125.33,USD,Bob Smith,Pending review
+TXN-1136,2024-08-23,August,Finance,Consulting,1666.67,1431.69,USD,Carol White,Approved
+TXN-1137,2024-08-18,August,Finance,Software,833.33,785.02,USD,Carol White,Q1 expenses
+TXN-1138,2024-08-22,August,Operations,Utilities,1500,1719.65,USD,Bob Smith,
+TXN-1139,2024-08-26,August,Operations,Salaries,9166.67,7135.74,USD,Bob Smith,Q1 expenses
+TXN-1140,2024-08-25,August,Operations,Office Supplies,666.67,693.97,USD,Bob Smith,Recurring
+TXN-1141,2024-08-06,August,Sales,Travel,2083.33,2573.51,USD,Alice Johnson,
+TXN-1142,2024-08-01,August,Sales,Salaries,12500,8883.16,USD,Bob Smith,
+TXN-1143,2024-08-25,August,Sales,Marketing Ads,2500,2583.09,USD,Carol White,Recurring
+TXN-1144,2024-09-28,September,Marketing,Marketing Ads,3750,3925.42,USD,Carol White,Pending review
+TXN-1145,2024-09-04,September,Marketing,Travel,666.67,760.49,USD,David Lee,
+TXN-1146,2024-09-09,September,Marketing,Salaries,10000,7773.49,USD,Carol White,Pending review
+TXN-1147,2024-09-23,September,Engineering,Software,2916.67,2223.43,USD,Alice Johnson,
+TXN-1148,2024-09-08,September,Engineering,Salaries,16666.67,18232.5,USD,David Lee,
+TXN-1149,2024-09-09,September,Engineering,Training,1250,1316.82,USD,Carol White,Approved
+TXN-1150,2024-09-24,September,Hr,Salaries,7500,7838.17,USD,Carol White,Approved
+TXN-1151,2024-09-12,September,Hr,Training,1000,1062.36,USD,David Lee,
+TXN-1152,2024-09-05,September,Hr,Office Supplies,416.67,365.67,USD,David Lee,Approved
+TXN-1153,2024-09-08,September,Finance,Salaries,7916.67,8247.63,USD,David Lee,Recurring
+TXN-1154,2024-09-22,September,Finance,Consulting,1666.67,1754.59,USD,Carol White,Q1 expenses
+TXN-1155,2024-09-28,September,Finance,Software,833.33,726.18,USD,Bob Smith,Recurring
+TXN-1156,2024-09-17,September,Operations,Utilities,1500,2003.76,USD,Bob Smith,Pending review
+TXN-1157,2024-09-19,September,Operations,Salaries,9166.67,9948.49,USD,Alice Johnson,Q1 expenses
+TXN-1158,2024-09-14,September,Operations,Office Supplies,666.67,523.71,USD,David Lee,Recurring
+TXN-1159,2024-09-10,September,Sales,Travel,2083.33,2329.54,USD,David Lee,Recurring
+TXN-1160,2024-09-10,September,Sales,Salaries,12500,10306.97,USD,Bob Smith,Approved
+TXN-1161,2024-09-05,September,Sales,Marketing Ads,2500,2854.19,USD,David Lee,Recurring
+TXN-1162,2024-10-28,October,Marketing,Marketing Ads,3750,4532.05,USD,Alice Johnson,Pending review
+TXN-1163,2024-10-23,October,Marketing,Travel,666.67,568.19,USD,David Lee,
+TXN-1164,2024-10-27,October,Marketing,Salaries,10000,11734.08,USD,Carol White,Q1 expenses
+TXN-1165,2024-10-28,October,Engineering,Software,2916.67,3133.38,USD,Carol White,
+TXN-1166,2024-10-17,October,Engineering,Salaries,16666.67,19132.85,USD,Bob Smith,
+TXN-1167,2024-10-09,October,Engineering,Training,1250,1676.78,USD,Bob Smith,Approved
+TXN-1168,2024-10-16,October,Hr,Salaries,7500,7168.73,USD,David Lee,Recurring
+TXN-1169,2024-10-20,October,Hr,Training,1000,864.33,USD,Carol White,
+TXN-1170,2024-10-19,October,Hr,Office Supplies,416.67,349.96,USD,Alice Johnson,
+TXN-1171,2024-10-03,October,Finance,Salaries,7916.67,6754.14,USD,Alice Johnson,Recurring
+TXN-1172,2024-10-02,October,Finance,Consulting,1666.67,1643.54,USD,David Lee,Recurring
+TXN-1173,2024-10-04,October,Finance,Software,833.33,884.5,USD,Carol White,
+TXN-1174,2024-10-17,October,Operations,Utilities,1500,1574.71,USD,Bob Smith,
+TXN-1175,2024-10-26,October,Operations,Salaries,9166.67,10531.52,USD,Carol White,Q1 expenses
+TXN-1176,2024-10-20,October,Operations,Office Supplies,666.67,668.23,USD,Bob Smith,
+TXN-1177,2024-10-22,October,Sales,Travel,2083.33,2628.4,USD,David Lee,Approved
+TXN-1178,2024-10-27,October,Sales,Salaries,12500,11904.52,USD,Bob Smith,
+TXN-1179,2024-10-22,October,Sales,Marketing Ads,2500,3724.08,USD,David Lee,Recurring
+TXN-1180,2024-11-16,November,Marketing,Marketing Ads,3750,4172.33,USD,Bob Smith,Approved
+TXN-1181,2024-11-18,November,Marketing,Travel,666.67,563.81,USD,Alice Johnson,
+TXN-1182,2024-11-27,November,Marketing,Salaries,10000,8072.39,USD,Bob Smith,
+TXN-1183,2024-11-10,November,Engineering,Software,2916.67,3169.97,USD,David Lee,Approved
+TXN-1184,2024-11-12,November,Engineering,Salaries,16666.67,15996.28,USD,David Lee,Pending review
+TXN-1185,2024-11-07,November,Engineering,Training,1250,1410.65,USD,Bob Smith,
+TXN-1186,2024-11-17,November,Hr,Salaries,7500,8138.87,USD,Alice Johnson,
+TXN-1187,2024-11-03,November,Hr,Training,1000,986.89,USD,Bob Smith,Pending review
+TXN-1188,2024-11-13,November,Hr,Office Supplies,416.67,353.16,USD,Alice Johnson,
+TXN-1189,2024-11-05,November,Finance,Salaries,7916.67,5758.01,USD,Bob Smith,Q1 expenses
+TXN-1190,2024-11-15,November,Finance,Consulting,1666.67,1532.72,USD,Alice Johnson,Q1 expenses
+TXN-1191,2024-11-14,November,Finance,Software,833.33,961.79,USD,Alice Johnson,
+TXN-1192,2024-11-03,November,Operations,Utilities,1500,1557.81,USD,Alice Johnson,Pending review
+TXN-1193,2024-11-14,November,Operations,Salaries,9166.67,7111.2,USD,Alice Johnson,Recurring
+TXN-1194,2024-11-12,November,Operations,Office Supplies,666.67,687.45,USD,Alice Johnson,Recurring
+TXN-1195,2024-11-02,November,Sales,Travel,2083.33,4575.18,USD,David Lee,
+TXN-1196,2024-11-21,November,Sales,Salaries,12500,10511.32,USD,Alice Johnson,Recurring
+TXN-1197,2024-11-06,November,Sales,Marketing Ads,2500,2569.18,USD,David Lee,
+TXN-1198,2024-12-02,December,Marketing,Marketing Ads,3750,3789.29,USD,Carol White,Approved
+TXN-1199,2024-12-27,December,Marketing,Travel,666.67,529.51,USD,David Lee,
+TXN-1200,2024-12-21,December,Marketing,Salaries,10000,10644.02,USD,Carol White,
+TXN-1201,2024-12-13,December,Engineering,Software,2916.67,3211.08,USD,Carol White,Approved
+TXN-1202,2024-12-24,December,Engineering,Salaries,16666.67,19915.82,USD,David Lee,Q1 expenses
+TXN-1203,2024-12-11,December,Engineering,Training,1250,1487.11,USD,Carol White,
+TXN-1204,2024-12-24,December,Hr,Salaries,7500,5640.15,USD,Carol White,Recurring
+TXN-1205,2024-12-21,December,Hr,Training,1000,831.19,USD,David Lee,
+TXN-1206,2024-12-22,December,Hr,Office Supplies,416.67,4575.18,USD,David Lee,Q1 expenses
+TXN-1207,2024-12-02,December,Finance,Salaries,7916.67,8648.82,USD,Bob Smith,
+TXN-1208,2024-12-12,December,Finance,Consulting,1666.67,1821.18,USD,David Lee,
+TXN-1209,2024-12-13,December,Finance,Software,833.33,1411.24,USD,Alice Johnson,
+TXN-1210,2024-12-16,December,Operations,Utilities,1500,1654.14,USD,Bob Smith,Q1 expenses
+TXN-1211,2024-12-26,December,Operations,Salaries,9166.67,11040.35,USD,Carol White,
+TXN-1212,2024-12-23,December,Operations,Office Supplies,666.67,781.15,USD,Bob Smith,
+TXN-1213,2024-12-01,December,Sales,Travel,2083.33,2327.6,USD,Carol White,Recurring
+TXN-1214,2024-12-03,December,Sales,Salaries,12500,11790.64,USD,Carol White,Pending review
+TXN-1215,2024-12-03,December,Sales,Marketing Ads,2500,2841.54,USD,Bob Smith,
